@@ -12,6 +12,46 @@
     return;
   }
 
+  const viewer = document.querySelector("[data-screen-viewer]");
+  if (viewer) {
+    const tabList = viewer.querySelector("[data-screen-tabs]");
+    const tabs = Array.from(tabList.querySelectorAll("[data-screen-tab]"));
+    const panels = tabs.map((tab) => document.getElementById(tab.getAttribute("aria-controls")));
+
+    function selectTab(index) {
+      tabs.forEach((tab, i) => {
+        const selected = i === index;
+        tab.setAttribute("aria-selected", String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        panels[i].hidden = !selected;
+      });
+    }
+
+    tabList.setAttribute("role", "tablist");
+    tabs.forEach((tab, index) => {
+      tab.setAttribute("role", "tab");
+      panels[index].setAttribute("role", "tabpanel");
+      panels[index].setAttribute("aria-labelledby", tab.id);
+      panels[index].tabIndex = 0;
+      tab.addEventListener("click", () => selectTab(index));
+      tab.addEventListener("keydown", (event) => {
+        const nextIndex = {
+          ArrowLeft: (index + tabs.length - 1) % tabs.length,
+          ArrowRight: (index + 1) % tabs.length,
+          Home: 0,
+          End: tabs.length - 1,
+        }[event.key];
+        if (nextIndex === undefined) return;
+        event.preventDefault();
+        selectTab(nextIndex);
+        tabs[nextIndex].focus();
+      });
+    });
+    selectTab(0);
+    viewer.dataset.enhanced = "";
+    tabList.hidden = false;
+  }
+
   const version = document.querySelector("[data-release-version]");
   const link = document.querySelector("[data-release-link]");
   if (!version || !link) return;

@@ -18,7 +18,7 @@
   <meta property="og:url" content="https://nycr0x.github.io/Haxora-haxball-client/ozellikler/" />
   <meta property="og:image" content="https://nycr0x.github.io/Haxora-haxball-client/site/screens/match-center.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="../site/style.css?v=32" />
+  <link rel="stylesheet" href="../site/style.css?v=33" />
 </head>
 <body>
   <a class="skip-link" href="#top">İçeriğe geç</a>
@@ -38,45 +38,63 @@
     <section class="page-intro">
       <div class="wrap">
         <p class="breadcrumb"><a href="../">Haxora</a> / Özellikler</p>
-        <h1>Haxora’da neler var?</h1>
-        <p class="lead">Maç kayıtlarını açma, klip paylaşma, sıralamaya bakma ve oyunu kendi düzenine göre ayarlama.</p>
+        <h1>Haxora özellik rehberi</h1>
+        <p class="lead">Bir maçı kayıttan aç, ilk klibini paylaş veya antrenman modunu seç. Her bölüm ilgili ekrana nasıl ulaşacağını gösterir.</p>
       </div>
     </section>
     <section class="section">
-      <div class="wrap">
-        <section class="doc-group">
-          <h2>Maç Merkezi ve Klipler</h2>
-          <div class="row-list">
-          <div class="feature-row"><h3>Maç Merkezi (Beta)</h3><p>Son maçlar Ayarlar’dan belirlediğin sınır içinde otomatik saklanır. Kayıtları yeniden oynatabilir, HBR2 dosyası açabilir ve gol anlarına gidebilirsin.</p></div>
-          <div class="feature-row"><h3>Klip kaydı</h3><p>Maçta varsayılan R tuşuyla son saniyeleri kaydet. Maç Merkezi’nde bir kayıt açarak başlangıç ve bitişi elle de seçebilirsin.</p></div>
-          <div class="feature-row"><h3>Klip akışı</h3><p>Klipleri etikete veya popülerliğe göre bul. Kodla klip aç, yorum yap veya kendi kaydını paylaş.</p></div>
-          </div>
-        </section>
-        <section class="doc-group">
-          <h2>Sıralama ve oyuncu profili</h2>
-          <div class="row-list">
-          <div class="feature-row"><h3>Genel sıralama</h3><p>Genel puan, kazanma oranı, maç, gol, asist ve seviyeye göre oyuncuları karşılaştır. Son 7 veya 30 güne bak ya da tüm zamanları seç.</p></div>
-          <div class="feature-row"><h3>Oyuncu istatistikleri</h3><p>Maç, gol, asist, galibiyet ve süreyi profilinde gör. İstatistiklerinin kimlere açık olacağını gizlilik ayarlarından seç.</p></div>
-          <div class="feature-row"><h3>Başarımlar</h3><p>Oynadıkça madalyalar açılır. Birini profilinde veya oyuncu satırında göstermek için vitrine ekle.</p></div>
-          </div>
-        </section>
-        <section class="doc-group">
-          <h2>Oyun ve antrenman</h2>
-          <div class="row-list">
-          <div class="feature-row"><h3>Oda listesi</h3><p>Oda adına göre ara, bağlantıyla katıl, favorilerini ve son girdiğin odaları gör. Dolu bir oda için otomatik katılmayı açabilirsin.</p></div>
-          <div class="feature-row"><h3>Antrenman</h3><p>Tek başına veya botlarla şut, pas ve pozisyon çalış. İstersen kendi sahanı yükle.</p></div>
-          <div class="feature-row"><h3>Kare hızı</h3><p>Varsayılan ve Sınırsız kare hızı seçenekleri Ayarlar › Oyun › Performans bölümünde.</p></div>
-          </div>
-        </section>
-        <section class="doc-group">
-          <h2>Sosyal özellikler ve görünüm</h2>
-          <div class="row-list">
-          <div class="feature-row"><h3>Arkadaşlar ve özel mesaj</h3><p>Çevrimiçi arkadaşlarını gör, yanlarına katıl veya özel mesaj gönder. Yerel susturma, oyuncunun mesajlarını yalnızca senin ekranında gizler.</p></div>
-          <div class="feature-row"><h3>Sade ve Normal görünüm</h3><p>Sade arayüzde maç kontrolleri skorbordun yanındaki menüde. Ayarlar’dan Normal görünüme geçebilir, skorbordu ve mini haritayı özelleştirebilirsin.</p></div>
-          <div class="feature-row"><h3>Temalar ve ayar paylaşımı</h3><p>Açık veya koyu temayı, vurgu rengini, topu ve gol efektlerini seç. Görünüm ve tuş düzenini paylaşım koduyla aktar.</p></div>
-          <div class="feature-row"><h3>Spotify ve Discord</h3><p>Spotify’ı bağlayarak maç içinden oynatmayı kontrol et. Discord Rich Presence açıkken Discord profilinde oyun durumun görünür.</p></div>
-          </div>
-        </section>
+      <div class="wrap guide-layout">
+        <nav class="guide-nav" aria-label="Özellik rehberi">
+          <a href="#mac-merkezi">Maç Merkezi ve klipler</a>
+          <a href="#siralama">Sıralama ve profil</a>
+          <a href="#odalar">Odalar ve arkadaşlar</a>
+          <a href="#antrenman">Antrenman</a>
+          <a href="#ayarlar">Görünüm ve ayarlar</a>
+        </nav>
+        <div class="guide-article">
+          <section class="doc-group" id="mac-merkezi">
+            <h2>Maç Merkezi ve klipler</h2>
+            <p>Ana menüden Maç Merkezi’ni (Beta) aç. Oynadığın maçlar ve yerelde sakladığın kesitler ayrı sekmelerde durur.</p>
+            <dl class="feature-details">
+              <div><dt>Bir kaydı yeniden izle</dt><dd><strong>Maçlar</strong> listesinden karşılaşmayı seç veya <strong>Kayıt dosyası aç</strong> ile HBR2 kaydını yükle. Zaman çizelgesinden gollere atlayabilir, oynatıcının altından takım ve oyuncu istatistiklerine bakabilirsin.</dd></div>
+              <div><dt>Kesit al</dt><dd>Oynatıcıdaki klip aralığını ayarla ve <strong>Önizle</strong> ile izle. Maç sırasında ise varsayılan <kbd>R</kbd> tuşu son 15 saniyeyi hızlıca kaydeder.</dd></div>
+              <div><dt>Klip gönder ve izle</dt><dd><strong>Akışa gönder</strong> ile klibini yayımla. Bir arkadaşının gönderdiği klibi açmak için ana menüde <strong>Klipler</strong> ekranına geç ve kodu <strong>Klip kodu</strong> alanına yapıştır. Galerideki klipleri etiketle bulabilir ve izlerken yorum bırakabilirsin.</dd></div>
+            </dl>
+          </section>
+          <section class="doc-group" id="siralama">
+            <h2>Sıralama ve profil</h2>
+            <p>Sıralamada dönem ve kategori seçerek oyuncuları karşılaştır. Profilinde kendi maçlarını, gollerini, asistlerini ve oyun süreni gör.</p>
+            <dl class="feature-details">
+              <div><dt>Dönem ve kategori</dt><dd><strong>Son 7 gün</strong>, <strong>Son 30 gün</strong> veya <strong>Tüm zamanlar</strong> seçeneklerinden birini kullan. Galibiyet ve kazanma oranı ayrı kategoriler. Oyuncuyu görünen adıyla veya kullanıcı adıyla arayabilirsin.</dd></div>
+              <div><dt>Gizlilik ve başarımlar</dt><dd>İstatistiklerinin kimlere açık olacağını profil gizlilik ayarlarından seç. Oynadıkça açılan madalyalardan birini vitrine ekleyebilirsin.</dd></div>
+            </dl>
+          </section>
+          <section class="doc-group" id="odalar">
+            <h2>Odalar ve arkadaşlar</h2>
+            <dl class="feature-details">
+              <div><dt>Odaya katıl</dt><dd><strong>Odalar</strong> ekranında isimle ara, favori listenden seç veya elindeki oda bağlantısını kullan. Yer kalmadığında otomatik katılmayı açarak boşluk bekleyebilirsin. <strong>Yenile</strong> düğmesi arama ve sıralama kontrollerinin yanında.</dd></div>
+              <div><dt>Arkadaşlarını bul</dt><dd>Arkadaş listenden kimin çevrimiçi olduğunu gör. Oynadığı odaya katıl veya özel mesaj gönder. Yerel susturmayı kullanırsan o oyuncunun mesajları senin ekranında gizlenir.</dd></div>
+            </dl>
+          </section>
+          <section class="doc-group" id="antrenman">
+            <h2>Antrenman</h2>
+            <p>Ana menüden <strong>Antrenman</strong> ekranını aç ve üst çubuktan bir mod seç.</p>
+            <dl class="feature-details">
+              <div><dt>Serbest</dt><dd>Topu sür, duvar paslarını dene ve şut açılarını çalış. Varsayılan sahayla başlayabilir veya kendi saha dosyanı yükleyebilirsin.</dd></div>
+              <div><dt>Kaleci botu</dt><dd>Kaleciyi geçmeye çalış. Üst çubukta gol ve kurtarış sayılarını takip et.</dd></div>
+              <div><dt>Pres botu</dt><dd>Üstüne gelen rakibe karşı topu saklama ve boş alana çıkma çalış.</dd></div>
+            </dl>
+            <figure class="feature-shot"><img src="../site/screens/training.png" width="1264" height="695" loading="lazy" alt="Classic sahada Kaleci botu ile Haxora antrenmanı" /><figcaption>Kaleci botu açıkken gol ve kurtarış sayıları üst çubukta görünür.</figcaption></figure>
+          </section>
+          <section class="doc-group" id="ayarlar">
+            <h2>Görünüm ve ayarlar</h2>
+            <dl class="feature-details">
+              <div><dt>Sade ve Normal görünüm</dt><dd>Sade görünümde maç kontrollerini skorbordun yanındaki menüden aç. Ayarlar’dan Normal görünüme geçebilir, skorbord ve mini haritayı düzenleyebilirsin.</dd></div>
+              <div><dt>Tema ve tuş düzeni</dt><dd>Açık veya koyu temayı, vurgu rengini, topu ve gol efektlerini seç. Görünüm ve tuş düzenini paylaşım koduyla aktar.</dd></div>
+              <div><dt>Performans ve bağlantılar</dt><dd>Kare hızı seçeneklerine <strong>Ayarlar › Oyun › Performans</strong> bölümünden ulaş. Spotify’ı bağlayarak maç içinden oynatmayı kontrol edebilirsin. Discord Rich Presence açıkken oyun durumun Discord profilinde görünür.</dd></div>
+            </dl>
+          </section>
+        </div>
       </div>
     </section>
   </main>
