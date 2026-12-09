@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="Now5xPxrOuB2wj3a2NfiiqLnlZWloico8uXRCIv5dWs" />
   <title>Haxora Kurulum Rehberi</title>
-  <meta name="description" content="Haxora’yı Windows 10 ve 11 için kurulum dosyası veya taşınabilir ZIP paketiyle kullan." />
-  <meta name="theme-color" content="#132433" />
+  <meta name="description" content="Haxora’yı Windows 10 ve 11 (64-bit) için kurulum dosyası veya taşınabilir ZIP paketiyle indir, SHA-256 ile doğrula ve başla." />
+  <meta name="theme-color" content="#213c4f" />
   <link rel="canonical" href="https://nycr0x.github.io/Haxora-haxball-client/kurulum/" />
   <link rel="icon" href="../site/Haxora_Icon.png" type="image/png" />
   <link rel="apple-touch-icon" href="../site/Haxora_Icon.png" />
@@ -18,74 +18,224 @@
   <meta property="og:url" content="https://nycr0x.github.io/Haxora-haxball-client/kurulum/" />
   <meta property="og:image" content="https://nycr0x.github.io/Haxora-haxball-client/site/screens/match-center.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="../site/style.css?v=33" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" />
+  <script>try{if(localStorage.getItem("haxora-site-theme")==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}</script>
+  <link rel="stylesheet" href="../site/style.css?v=34" />
 </head>
 <body>
   <a class="skip-link" href="#top">İçeriğe geç</a>
+
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="wordmark" href="../"><img src="../site/Haxora_Icon.png" width="34" height="34" alt="" />HAXORA</a>
-      <nav class="site-nav" aria-label="Ana menü">
-        <a href="../ozellikler/">Özellikler</a>
-        <a href="../kurulum/" aria-current="page">Kurulum</a>
-        <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Sürümler</a>
-        <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe" class="top-download">İndir</a>
-        <a href="../en/" class="language" lang="en" hreflang="en">English</a>
+      <a class="wordmark" href="../">
+        <img src="../site/Haxora_Icon.png" width="30" height="30" alt="" />
+        <span class="wordmark-text">
+          <span class="wordmark-name">HAXORA</span>
+          <span class="wordmark-sub">kurulum rehberi</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Ana menü">
+        <a class="nav-link" href="../ozellikler/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          Özellikler
+        </a>
+        <a class="nav-link" href="../kurulum/" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+          Kurulum
+        </a>
+        <a class="nav-link" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          Sürümler
+        </a>
+        <a class="nav-link" href="https://github.com/nycr0x/Haxora-haxball-client">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          GitHub
+        </a>
       </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Açık temaya geç" title="Açık temaya geç" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <a class="lang-pill" href="../en/" lang="en" hreflang="en" title="English">EN</a>
+        <a class="top-download" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">
+          <span>İndir</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+        </a>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Menüyü aç">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
   </header>
+
   <main id="top">
     <section class="page-intro">
       <div class="wrap">
         <p class="breadcrumb"><a href="../">Haxora</a> / Kurulum</p>
         <h1>Haxora’yı kur</h1>
-        <p class="lead">Windows 10 ve 11 için 64 bit kurulum dosyası ve taşınabilir ZIP paketi.</p>
+        <p class="lead">Windows 10 ve 11 (64-bit) için kurulum dosyası veya taşınabilir ZIP paketi. Hesap açmadan hemen oynamaya başlayabilirsin.</p>
       </div>
     </section>
+
     <section class="section" id="kurulum">
       <div class="wrap">
-        <header class="section-head"><h2>Paket seç</h2><a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">GitHub Sürümler →</a></header>
-        <div class="install-grid">
-          <article class="copy-panel"><h3>Kurulum dosyası</h3><p>Haxora-Setup.exe dosyasını aç, kurulumu bitir ve Başlat menüsünden Haxora’yı çalıştır.</p><div class="actions"><a class="button primary" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">Haxora-Setup.exe</a></div></article>
-          <article class="copy-panel"><h3>Taşınabilir paket</h3><p>Haxora.zip dosyasını bir klasöre çıkar ve içindeki Haxora.exe’yi aç.</p><div class="actions"><a class="button" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">Haxora.zip</a></div></article>
-        </div>
-        <div class="notice" id="guvenlik">
-          <h3 id="uyari">Dosyayı doğrula</h3>
-          <p>Sürüm notları her iki paket için SHA-256 değerini içerir. PowerShell’de <code>Get-FileHash .\Haxora-Setup.exe</code> çıktısını GitHub’daki değerle karşılaştırabilirsin.</p>
+        <header class="section-head">
+          <h2>Paket seç</h2>
+          <a data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">GitHub Sürümler ↗</a>
+        </header>
+
+        <div class="download-panel">
+          <div class="release-bar">
+            <div class="release-bar-left">
+              <span class="release-tag">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-release-version>Haxora 1.0.32</span>
+              </span>
+              <span class="release-req">Windows 10 / 11 · 64-bit · Ücretsiz</span>
+            </div>
+            <a data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Değişiklik notları ve SHA-256 ↗</a>
+          </div>
+
+          <div class="install-grid">
+            <article class="package">
+              <div class="package-head">
+                <h3>Kurulum dosyası</h3>
+                <span class="pkg-badge">Önerilen</span>
+              </div>
+              <p><code>Haxora-Setup.exe</code> dosyasını çalıştır, kurulumu tamamla ve Başlat menüsünden Haxora’yı aç.</p>
+              <div class="package-foot">
+                <a class="button primary" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+                  Haxora-Setup.exe
+                </a>
+                <span class="pkg-size" data-asset-size="Haxora-Setup.exe">~99 MB</span>
+              </div>
+            </article>
+
+            <article class="package">
+              <div class="package-head">
+                <h3>Taşınabilir paket</h3>
+                <span class="pkg-badge neutral">Kurulumsuz</span>
+              </div>
+              <p><code>Haxora.zip</code> dosyasını istediğin bir klasöre çıkar ve içindeki <code>Haxora.exe</code> dosyasını çalıştır.</p>
+              <div class="package-foot">
+                <a class="button" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+                  Haxora.zip
+                </a>
+                <span class="pkg-size" data-asset-size="Haxora.zip">~150 MB</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="verify-bar" id="guvenlik">
+            <div class="verify-block">
+              <strong>Dosyayı SHA-256 ile doğrula</strong>
+              <p>Sürüm notları her iki paket için SHA-256 özetini içerir. İndirdiğin dosyayı PowerShell’de doğrulayıp GitHub’daki değerle karşılaştırabilirsin:</p>
+              <div class="cmd-box">
+                <code>Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256</code>
+                <button type="button" class="copy-btn" data-copy="Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256">Kopyala</button>
+              </div>
+            </div>
+            <div class="verify-block" id="uyari">
+              <strong>Windows SmartScreen uyarısı neden çıkar?</strong>
+              <p>Windows <em>“bilgisayarınızı korudu”</em> derse <strong>Ek bilgi → Yine de çalıştır</strong> seçeneğini kullan. Uyarı, dosyanın ücretli kod imzalama sertifikası bulunmamasından kaynaklanır; yalnızca bu reponun <a href="https://github.com/nycr0x/Haxora-haxball-client/releases">GitHub Releases</a> sayfasından indir.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-    <section class="section paper" id="dil">
+
+    <section class="section alt" id="dil">
       <div class="wrap">
-        <header class="section-head"><h2>İlk açılış</h2></header>
+        <header class="section-head">
+          <h2>İlk açılış</h2>
+        </header>
         <div class="row-list">
-          <div class="feature-row"><h3>Oyuncu adı ve dil</h3><p>Oyuncu adını yaz ve odaya gir. Dili daha sonra ana menüdeki TR / EN düğmesinden değiştir.</p></div>
-          <div class="feature-row"><h3>Hesap</h3><p>Odaya girip oynamak için hesap gerekmez. Arkadaş listesi, özel mesaj, ayar eşitleme ve klip paylaşımı için hesap kullanılır.</p></div>
-          <div class="feature-row"><h3>Güncellemeler</h3><p>Uygulama yeni bir sürüm bulduğunda duyuru gösterir. Sürüm notlarına ve indirmelere GitHub’dan da ulaşabilirsin.</p></div>
+          <div class="feature-row">
+            <h3>Oyuncu adı ve dil</h3>
+            <p>İlk açılışta arayüz dilini (TR / EN) ve oyuncu adını seçip doğrudan odalara katılabilirsin. Dili daha sonra ana menü üst çubuğundan veya Ayarlar’dan yeniden başlatmadan değiştir.</p>
+          </div>
+          <div class="feature-row">
+            <h3>Hesap gerekliliği</h3>
+            <p>Oynamak, antrenman yapmak ve yerel ayarlarını kullanmak için hesap gerekmez. Haxora hesabı yalnızca arkadaş listesi, özel mesaj, ayar eşitleme ve klip yayımlama için kullanılır.</p>
+          </div>
+          <div class="feature-row">
+            <h3>Ayarlar ve gizlilik</h3>
+            <p>Tema, tuş atamaları ve favori odalar bilgisayarında yerel olarak tutulur. Spotify bağlantısı doğrudan Spotify’ın kendi giriş ekranından yapılır ve Haxora şifreni görmez.</p>
+          </div>
+          <div class="feature-row">
+            <h3>Güncellemeler</h3>
+            <p>Yeni bir sürüm yayınlandığında uygulama içinden duyuru gösterilir. Güncel paketler ve sürüm notları her zaman GitHub Sürümler sayfasında yer alır.</p>
+          </div>
         </div>
       </div>
     </section>
+
     <section class="section" id="sss">
       <div class="wrap">
-        <div class="section-head"><h2>Sık sorulanlar</h2></div>
+        <header class="section-head">
+          <h2>Sık sorulanlar</h2>
+        </header>
         <div class="faq-list">
-          <details><summary>Haxora nedir?</summary><p>Windows için geliştirilmiş ücretsiz ve bağımsız bir HaxBall istemcisi.</p></details>
-          <details><summary>Dil nereden değişir?</summary><p>Ana menünün üst çubuğundaki TR / EN düğmesinden veya Ayarlar › Genel › Dil bölümünden.</p></details>
-          <details><summary>Yeni sürümleri nereden bulurum?</summary><p>Güncel kurulum dosyası, ZIP paketi ve değişiklikler GitHub Sürümler sayfasında yer alır.</p></details>
-          <details><summary>Arkadaşımın klibini nasıl izlerim?</summary><p>Klipler ekranındaki Klip kodu alanına gönderdiği kodu yapıştırıp aç.</p></details>
+          <details>
+            <summary>Haxora nedir?</summary>
+            <p>Windows 10 ve 11 (64-bit) için geliştirilmiş ücretsiz, reklamsız ve bağımsız bir HaxBall istemcisi.</p>
+          </details>
+          <details>
+            <summary>Mac veya Linux sürümü var mı?</summary>
+            <p>Şu an yalnızca Windows 10 ve 11 (64-bit) destekleniyor.</p>
+          </details>
+          <details>
+            <summary>Yeni sürümleri nereden bulurum?</summary>
+            <p>Güncel kurulum dosyası, taşınabilir ZIP paketi, değişiklik notları ve SHA-256 değerleri GitHub Sürümler sayfasında yayınlanır.</p>
+          </details>
+          <details>
+            <summary>Arkadaşımın klibini nasıl izlerim?</summary>
+            <p>Ana menüdeki Klipler ekranında sağ üstteki Klip kodu alanına gönderdiği kodu yapıştırıp aç.</p>
+          </details>
         </div>
       </div>
     </section>
-    <section class="section paper" id="sorun"><div class="wrap"><header class="section-head"><h2>Sorun bildir</h2><a href="https://github.com/nycr0x/Haxora-haxball-client/issues">GitHub’da konu aç →</a></header><p>Haxora sürümünü, ne yaparken sorun yaşadığını ve varsa ekran görüntüsünü ekle.</p></div></section>
+
+    <section class="section alt" id="sorun">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Sorun bildir</h2>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client/issues">GitHub’da konu aç ↗</a>
+        </header>
+        <div class="notice">
+          <h3>Hızlı çözüm için neleri eklemelisin?</h3>
+          <p>Bir hata ya da öneri paylaşırken kullandığın <strong>Haxora sürümünü</strong>, sorunu tekrar oluşturmak için <strong>adım adım yaptıklarını</strong> ve varsa <strong>ekran görüntüsünü veya kaydını</strong> ekle.</p>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-row">
-        <strong>Haxora · <a href="https://github.com/nycr0x">nycr0x</a></strong>
-        <div class="footer-links"><a href="https://github.com/nycr0x/Haxora-haxball-client">GitHub</a><a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Sürümler</a><a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Sorun bildir</a><a href="../en/" hreflang="en">English</a></div>
+        <div class="footer-brand">
+          <img src="../site/Haxora_Icon.png" width="24" height="24" alt="" />
+          <span>HAXORA · <a href="https://github.com/nycr0x">nycr0x</a></span>
+        </div>
+        <div class="footer-links">
+          <a href="../">Ana sayfa</a>
+          <a href="../ozellikler/">Özellikler</a>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client">GitHub</a>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Sürümler</a>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Sorun bildir</a>
+          <a href="../en/" lang="en" hreflang="en">English</a>
+        </div>
       </div>
-      <p>Haxora, HaxBall topluluğu için bağımsız olarak geliştiriliyor.</p>
+      <p class="footer-note">Haxora, HaxBall topluluğu için bağımsız olarak geliştirilmektedir; HaxBall ile resmî bir bağı yoktur. <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a> üzerine kuruludur.</p>
     </div>
   </footer>
+
+  <script src="../site/home.js?v=34" defer></script>
 </body>
 </html>

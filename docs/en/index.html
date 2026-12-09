@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="Now5xPxrOuB2wj3a2NfiiqLnlZWloico8uXRCIv5dWs" />
-  <title>Haxora — HaxBall client for Windows</title>
-  <meta name="description" content="Play HaxBall on Windows with Haxora. Review replays in Match Center, share clips, browse the leaderboard, and practice on your own." />
-  <meta name="theme-color" content="#132433" />
+  <title>Haxora — HaxBall Client for Windows</title>
+  <meta name="description" content="Play HaxBall on Windows with higher FPS. Match Center replays, instant clips, player leaderboard, bot training, Spotify controls, and Discord Rich Presence." />
+  <meta name="theme-color" content="#213c4f" />
   <link rel="canonical" href="https://nycr0x.github.io/Haxora-haxball-client/en/" />
   <link rel="alternate" hreflang="tr" href="https://nycr0x.github.io/Haxora-haxball-client/" />
   <link rel="alternate" hreflang="en" href="https://nycr0x.github.io/Haxora-haxball-client/en/" />
@@ -16,155 +16,546 @@
   <meta property="og:site_name" content="Haxora" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Haxora — HaxBall client for Windows" />
-  <meta property="og:description" content="Play HaxBall on Windows with Haxora. Review replays in Match Center, share clips, browse the leaderboard, and practice on your own." />
+  <meta property="og:title" content="Haxora — HaxBall Client for Windows" />
+  <meta property="og:description" content="A free, independent HaxBall desktop client for Windows with high FPS, Match Center replays, clips, leaderboard, and training." />
   <meta property="og:url" content="https://nycr0x.github.io/Haxora-haxball-client/en/" />
   <meta property="og:image" content="https://nycr0x.github.io/Haxora-haxball-client/site/screens/match-center.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="../site/style.css?v=33" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Haxora","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","url":"https://nycr0x.github.io/Haxora-haxball-client/","downloadUrl":"https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe","inLanguage":"en","isAccessibleForFree":true,"description":"Play HaxBall on Windows with Haxora. Review replays in Match Center, share clips, browse the leaderboard, and practice on your own.","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" />
+  <script>try{if(localStorage.getItem("haxora-site-theme")==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}</script>
+  <link rel="stylesheet" href="../site/style.css?v=34" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Haxora","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","url":"https://nycr0x.github.io/Haxora-haxball-client/","downloadUrl":"https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe","inLanguage":"en","isAccessibleForFree":true,"description":"A free, independent HaxBall desktop client for Windows with high FPS, Match Center replays, clips, leaderboard, and training.","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
 </head>
 <body>
   <a class="skip-link" href="#top">Skip to content</a>
+
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="wordmark" href="./"><img src="../site/Haxora_Icon.png" width="34" height="34" alt="" />HAXORA</a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="#features">Features</a>
-        <a href="#install">Installation</a>
-        <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Releases</a>
-        <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe" class="top-download">Download</a>
-        <a href="../" class="language" lang="tr" hreflang="tr">Türkçe</a>
+      <a class="wordmark" href="./">
+        <img src="../site/Haxora_Icon.png" width="30" height="30" alt="" />
+        <span class="wordmark-text">
+          <span class="wordmark-name">HAXORA</span>
+          <span class="wordmark-sub">windows client</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link" href="#features">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          Features
+        </a>
+        <a class="nav-link" href="#install">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+          Install
+        </a>
+        <a class="nav-link" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          Releases
+        </a>
+        <a class="nav-link" href="https://github.com/nycr0x/Haxora-haxball-client">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          GitHub
+        </a>
       </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to light theme" title="Switch to light theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <a class="lang-pill" href="../" lang="tr" hreflang="tr" title="Türkçe">TR</a>
+        <a class="top-download" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">
+          <span>Download</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+        </a>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
   </header>
+
   <main id="top">
     <section class="hero" id="download">
-      <div class="wrap hero-grid">
-        <div class="hero-copy" id="about">
-          <p class="product-label">HaxBall client for Windows</p>
-          <h1>Play HaxBall on your desktop.</h1>
-          <p class="hero-lead">Join your favourite room and play with friends. When the match ends, review the replay and turn a good play into a clip.</p>
-          <div class="actions"><a class="button primary" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">Download for Windows ↓</a><a class="hero-link" href="#features">Explore the features ↓</a></div>
-          <p class="platform">Windows 10 / 11 · x64 · Free</p>
+      <div class="hero-pitch-bg" aria-hidden="true">
+        <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1.2">
+          <line x1="720" y1="0" x2="720" y2="760" />
+          <circle cx="720" cy="340" r="145" />
+          <circle cx="720" cy="340" r="5" fill="currentColor" />
+          <rect x="70" y="60" width="1300" height="560" rx="2" />
+        </svg>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-top">
+          <div id="about">
+            <a class="release-pill" data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-release-version data-version-format="short">v1.0.32</span>
+              <span class="sep">·</span>
+              <span>Windows 10 / 11 x64</span>
+            </a>
+            <h1>Play HaxBall in its own window.</h1>
+            <p class="hero-lead">Higher FPS with no browser throttling. Match Center replays, instant clips, a player leaderboard, and bot training in one Windows client.</p>
+          </div>
+
+          <div class="hero-cta-box">
+            <div class="hero-actions">
+              <a class="button primary" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+                Haxora-Setup.exe
+              </a>
+              <a class="button" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">Portable ZIP</a>
+            </div>
+            <div class="hero-meta">
+              <span>Free &amp; ad-free</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>No account required</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>EN / TR</span>
+            </div>
+          </div>
         </div>
-        <div class="screen-viewer" data-screen-viewer>
-          <div class="screen-tabs" data-screen-tabs aria-label="Haxora application screenshots" hidden>
-            <button type="button" id="screen-tab-match" data-screen-tab aria-controls="screen-match">Match Center</button>
-            <button type="button" id="screen-tab-clips" data-screen-tab aria-controls="screen-clips">Clips</button>
-            <button type="button" id="screen-tab-rank" data-screen-tab aria-controls="screen-rank">Leaderboard</button>
-            <button type="button" id="screen-tab-practice" data-screen-tab aria-controls="screen-practice">Training</button>
+
+        <div class="client-window" data-screen-viewer id="features">
+          <div class="window-bar">
+            <div class="screen-tabs" data-screen-tabs aria-label="Haxora application screenshots" hidden>
+              <button type="button" id="screen-tab-match" data-screen-tab aria-controls="screen-match">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none"/></svg>
+                Match Center <span class="beta-badge">Beta</span>
+              </button>
+              <button type="button" id="screen-tab-editor" data-screen-tab aria-controls="screen-editor">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
+                Clip Editor
+              </button>
+              <button type="button" id="screen-tab-clips" data-screen-tab aria-controls="screen-clips">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3Z"/></svg>
+                Clips
+              </button>
+              <button type="button" id="screen-tab-rank" data-screen-tab aria-controls="screen-rank">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                Leaderboard
+              </button>
+              <button type="button" id="screen-tab-practice" data-screen-tab aria-controls="screen-practice">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+                Training
+              </button>
+            </div>
+            <button type="button" class="window-zoom-btn" data-zoom-active>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>Full size</span>
+            </button>
           </div>
-          <div class="product-shot" id="screen-match" data-screen-panel>
-            <figure>
-              <img src="../site/screens/match-center.png" width="1366" height="900" fetchpriority="high" alt="A sample match with the pitch, replay controls, and timeline" />
-              <figcaption><p><a class="screen-jump" href="#replays-and-clips">Match Center</a> <span>Open a replay, jump to a goal marker, and watch the play again.</span></p><a class="enlarge" href="../site/screens/match-center.png" target="_blank" rel="noopener">Enlarge screenshot ↗</a></figcaption>
-            </figure>
+
+          <div class="product-shot" id="screen-match" data-screen-panel data-screen-title="Match Center (Beta)">
+            <div class="shot-stage">
+              <img src="../site/screens/match-center.png" width="1350" height="835" fetchpriority="high" alt="Haxora Match Center showing the pitch replay, playback timeline, goal markers, and achievements" />
+            </div>
+            <div class="shot-bar">
+              <div class="shot-bar-copy">
+                <strong>Match Center (Beta)</strong>
+                <span>Auto-saves recent matches, imports HBR2 replays, jumps straight to goals, and tracks 37 achievements.</span>
+              </div>
+              <div class="shot-bar-actions"><a href="#replays-and-clips">Details ↓</a></div>
+            </div>
           </div>
-          <div class="product-shot" id="screen-clips" data-screen-panel>
-            <figure>
-              <img src="../site/screens/clips.png" width="1350" height="835" loading="lazy" alt="A clip gallery with scores and durations on the thumbnails" />
-              <figcaption><p><a class="screen-jump" href="#replays-and-clips">Clips</a> <span>Pick a clip by score and duration. The player and comments share one screen.</span></p><a class="enlarge" href="../site/screens/clips.png" target="_blank" rel="noopener">Enlarge screenshot ↗</a></figcaption>
-            </figure>
+
+          <div class="product-shot" id="screen-editor" data-screen-panel data-screen-title="Clip Editor & Match Analysis">
+            <div class="shot-stage">
+              <img src="../site/screens/clip-editor.png" width="1350" height="835" loading="lazy" alt="Match Center timeline trimming handles above the possession bar and player statistics table" />
+            </div>
+            <div class="shot-bar">
+              <div class="shot-bar-copy">
+                <strong>Clip Editor &amp; Analysis</strong>
+                <span>Drag the amber handles to set start and end, and inspect possession, shots, passes, xG, and saves.</span>
+              </div>
+              <div class="shot-bar-actions"><a href="#replays-and-clips">Details ↓</a></div>
+            </div>
           </div>
-          <div class="product-shot" id="screen-rank" data-screen-panel>
-            <figure>
-              <img src="../site/screens/leaderboard.png" width="1366" height="630" loading="lazy" alt="Sample players in the leaderboard table with category filters" />
-              <figcaption><p><a class="screen-jump" href="#ranking-and-profile">Leaderboard</a> <span>Choose a category and time period, then search for a player.</span></p><a class="enlarge" href="../site/screens/leaderboard.png" target="_blank" rel="noopener">Enlarge screenshot ↗</a></figcaption>
-            </figure>
+
+          <div class="product-shot" id="screen-clips" data-screen-panel data-screen-title="Clips Gallery">
+            <div class="shot-stage">
+              <img src="../site/screens/clips.png" width="1350" height="835" loading="lazy" alt="Haxora Clips gallery with category tags, scores, and durations" />
+            </div>
+            <div class="shot-bar">
+              <div class="shot-bar-copy">
+                <strong>Clips</strong>
+                <span>Browse community clips by tag and period, upvote, comment, or open a friend’s play by clip code.</span>
+              </div>
+              <div class="shot-bar-actions"><a href="#replays-and-clips">Details ↓</a></div>
+            </div>
           </div>
-          <div class="product-shot" id="screen-practice" data-screen-panel>
-            <figure>
-              <img src="../site/screens/training.png" width="1264" height="695" loading="lazy" alt="Shooting practice against a blue keeper on the Classic stadium" />
-              <figcaption><p><a class="screen-jump" href="#rooms-and-training">Training</a> <span>Practice freely, shoot against a keeper, or hold the ball against a press bot.</span></p><a class="enlarge" href="../site/screens/training.png" target="_blank" rel="noopener">Enlarge screenshot ↗</a></figcaption>
-            </figure>
+
+          <div class="product-shot" id="screen-rank" data-screen-panel data-screen-title="Player Leaderboard">
+            <div class="shot-stage">
+              <img src="../site/screens/leaderboard.png" width="1366" height="630" loading="lazy" alt="Haxora Leaderboard table with overall rating, win rate, goals, assists, and search" />
+            </div>
+            <div class="shot-bar">
+              <div class="shot-bar-copy">
+                <strong>Leaderboard</strong>
+                <span>Compare overall rating, win rate, matches, wins, goals, assists, and level across time periods.</span>
+              </div>
+              <div class="shot-bar-actions"><a href="#ranking-and-profile">Details ↓</a></div>
+            </div>
+          </div>
+
+          <div class="product-shot" id="screen-practice" data-screen-panel data-screen-title="Training — Keeper Bot">
+            <div class="shot-stage">
+              <img src="../site/screens/training.png" width="1264" height="695" loading="lazy" alt="Shooting practice against a keeper bot on the Classic stadium in Haxora Training" />
+            </div>
+            <div class="shot-bar">
+              <div class="shot-bar-copy">
+                <strong>Training</strong>
+                <span>Zero-latency local physics with Free practice, Keeper bot, Press bot, and custom .hbs stadiums.</span>
+              </div>
+              <div class="shot-bar-actions"><a href="#rooms-and-training">Details ↓</a></div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <nav class="section-nav" id="features" aria-label="On this page">
-      <div class="wrap"><a href="#replays-and-clips">Replays and clips</a><a href="#ranking-and-profile">Leaderboard and profile</a><a href="#rooms-and-training">Rooms and training</a></div>
-    </nav>
+    <div class="spec-strip">
+      <div class="wrap spec-grid">
+        <div class="spec-item">
+          <span class="spec-num">01 / PERFORMANCE</span>
+          <h2>High FPS, no throttling</h2>
+          <p>Lift the frame rate cap. The game keeps running smoothly even in the background.</p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-num">02 / REPLAYS &amp; STATS</span>
+          <h2>Match Center &amp; HBR2</h2>
+          <p>Auto-record recent matches. Inspect possession, xG, shots, passes, and saves.</p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-num">03 / INSTANT CLIPS</span>
+          <h2>One-key clip capture</h2>
+          <p>Press <kbd>R</kbd> mid-match to save the last 15 seconds, trim on the timeline, and share.</p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-num">04 / DESKTOP</span>
+          <h2>Built for real matches</h2>
+          <p>Client-side mute, Spotify playback controls, Discord RPC, and shareable config codes.</p>
+        </div>
+      </div>
+    </div>
 
-    <section class="section walkthrough" id="replays-and-clips">
+    <section class="section" id="replays-and-clips">
       <div class="wrap">
-        <header class="section-lead"><h2>From match replay to shared clip</h2><p>Use Match Center (Beta) to revisit a play, see what happened, and cut a clip from the recording.</p></header>
-        <div class="walkthrough-grid">
-          <figure class="feature-shot"><img src="../site/screens/clip-editor.png" width="1350" height="835" loading="lazy" alt="A three-second range selected on the Match Center timeline above the analysis table" /><figcaption>Trimming in Match Center. The yellow handles set the start and end of the clip.</figcaption></figure>
+        <header class="section-lead">
+          <span class="section-kicker amber">Match Center &amp; Clips</span>
+          <h2>From match replay to shared clip.</h2>
+          <p>Revisit any play after the match ends, jump straight to goals, check per-player stats, and cut a clip without leaving the client.</p>
+        </header>
+
+        <div class="split-grid">
+          <figure class="shot-frame" data-shot-title="Clip Editor & Match Analysis">
+            <img src="../site/screens/clip-editor.png" width="1350" height="835" alt="Selected clip range on the Match Center timeline above the match analysis table" />
+            <figcaption>
+              <span>Timeline trimming with amber handles and full match analysis underneath.</span>
+              <button type="button" class="zoom-hint">Enlarge ↗</button>
+            </figcaption>
+          </figure>
+
           <div>
-            <ol class="walkthrough-steps">
-              <li><h3>Open a replay</h3><p>Recent matches appear in Match Center when automatic recording is on. Five are kept by default. To import an HBR2 file, use <strong>Open replay file</strong>.</p></li>
-              <li><h3>Find and trim the play</h3><p>Jump to a goal marker, then drag the yellow handles to set the start and end. Possession, shots, and passes appear below the player.</p></li>
-              <li><h3>Save or share</h3><p>Save the clip locally or post it to the Clips feed. Use the <strong>Share</strong> button on a published clip to copy its code.</p></li>
+            <div class="telemetry-bar" aria-hidden="true">
+              <div class="telemetry-labels">
+                <span class="team-red">RED 54%</span>
+                <span>POSSESSION · xG · SHOTS · PASSES</span>
+                <span class="team-blue">46% BLUE</span>
+              </div>
+              <div class="telemetry-track">
+                <div class="seg-red"></div>
+                <div class="seg-blue"></div>
+              </div>
+            </div>
+
+            <ol class="step-list">
+              <li>
+                <span class="step-index">1</span>
+                <div>
+                  <h3>Open a replay or import HBR2</h3>
+                  <p>With auto-recording enabled, your last 5 matches stay ready in Match Center. You can also load any local <code>.hbr2</code> file or open a friend’s match with a <code>MAC-XXXXXX</code> code.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-index">2</span>
+                <div>
+                  <h3>Find the play and trim</h3>
+                  <p>Jump straight to a goal marker, drag the amber handles (or pick quick <strong>5 / 10 / 15 / 30 s</strong> presets), and review possession, shots, xG, passes, and saves below.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-index">3</span>
+                <div>
+                  <h3>Save locally or publish</h3>
+                  <p>Keep the segment locally or send it to the community <strong>Clips</strong> feed. Copy its clip code from the <strong>Share</strong> button to send directly to teammates.</p>
+                </div>
+              </li>
             </ol>
-            <p class="shortcut-note">During a match, press <kbd>R</kbd> to save the last 15 seconds to <strong>Match Center › Clips</strong>. You can change the key and duration in Settings.</p>
+
+            <div class="shortcut-bar">
+              Press <kbd>R</kbd> during a match to capture the last 15 seconds straight into <strong>Match Center › Clips</strong>. Both the hotkey and duration are configurable in Settings.
+              <div class="shortcut-keys">
+                <span><kbd>Space</kbd> play</span>
+                <span><kbd>Z</kbd> slow-mo</span>
+                <span><kbd>←</kbd><kbd>→</kbd> ±2 sec</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section ranking" id="ranking-and-profile">
-      <div class="wrap split-section">
+    <section class="section alt" id="ranking-and-profile">
+      <div class="wrap split-grid reverse">
         <div>
-          <header class="section-lead"><h2>Find your place on the leaderboard</h2><p>Open the <strong>Leaderboard</strong> from the main menu. Browse by overall rating, wins, win rate, matches, goals, assists, or level.</p></header>
+          <header class="section-lead" style="margin-bottom: 18px;">
+            <span class="section-kicker">Leaderboard &amp; Profile</span>
+            <h2>Track your form on the leaderboard.</h2>
+            <p>Open <strong>Leaderboard</strong> from the main menu to compare performance across every key match metric.</p>
+          </header>
+
+          <div class="chip-row" aria-label="Leaderboard categories">
+            <span class="chip active">Overall rating</span>
+            <span class="chip">Win %</span>
+            <span class="chip">Matches</span>
+            <span class="chip">Wins</span>
+            <span class="chip">Goals</span>
+            <span class="chip">Assists</span>
+            <span class="chip">Level</span>
+          </div>
+
           <dl class="feature-details">
-            <div><dt>Pick a time period</dt><dd>See the last 7 days, the last 30 days, or all time. Player search applies to the period and category you select.</dd></div>
-            <div><dt>Check your profile</dt><dd>See matches, goals, assists, and time played together. Choose which achievements to show and who can see your stats.</dd></div>
+            <div>
+              <dt>Time filters and player lookup</dt>
+              <dd>Switch between <strong>Last 7 days</strong>, <strong>Last 30 days</strong>, or <strong>All time</strong>. Search by display name or <code>@username</code> within the active category.</dd>
+            </div>
+            <div>
+              <dt>Profile, 37 achievements, and privacy</dt>
+              <dd>View matches, goals, assists, and total playtime in one place. Showcase unlocked medals and decide who can see your stats.</dd>
+            </div>
           </dl>
         </div>
-        <figure class="feature-shot"><img src="../site/screens/leaderboard.png" width="1366" height="630" loading="lazy" alt="Sample players in the leaderboard table with category filters" /></figure>
+
+        <figure class="shot-frame" data-shot-title="Player Leaderboard">
+          <img src="../site/screens/leaderboard.png" width="1366" height="630" alt="Haxora Leaderboard showing player ranks, rating, win rate, goals, and assists" />
+          <figcaption>
+            <span>Live online count, total match/goal counters, and period filters.</span>
+            <button type="button" class="zoom-hint">Enlarge ↗</button>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section play-section" id="rooms-and-training">
+    <section class="section" id="rooms-and-training">
       <div class="wrap">
-        <header class="section-lead"><h2>Find a room or warm up on your own</h2></header>
-        <div class="walkthrough-grid">
-          <figure class="feature-shot"><img src="../site/screens/training.png" width="1264" height="695" loading="lazy" alt="The Classic stadium in Haxora Training with Keeper bot selected" /><figcaption>Training · Keeper bot</figcaption></figure>
-          <dl class="feature-details">
-            <div><dt>Room list</dt><dd>Search room names, join by link, or go back to your favourites. Turn on auto-join for a full room. The refresh button sits next to the filters.</dd></div>
-            <div><dt>Training</dt><dd>Try a stadium in free practice, take shots against a keeper, or make space against a press bot. You can load your own stadium file too.</dd></div>
-            <div><dt>Friends and settings</dt><dd>Join a friend's room or send a private message. Set up your scoreboard, minimap, and keys. Share your layout with a code.</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
+        <header class="section-lead">
+          <span class="section-kicker pitch">Rooms &amp; Training</span>
+          <h2>Jump into a room or warm up solo.</h2>
+          <p>Queue for a full room, join online friends in one click, or run zero-latency shooting and dribbling drills against bots.</p>
+        </header>
 
-    <section class="section download-section" id="install">
-      <div class="wrap">
-        <header class="section-lead"><h2>Download Haxora</h2><p id="safety">You can join rooms and play without an account. Sign in to use friends, private messages, settings sync, and clip publishing.</p></header>
-        <div class="download-panel" id="release">
-          <div class="release-row"><strong data-release-version>Latest release</strong><a data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">GitHub release notes ↗</a></div>
-          <div class="install-grid">
-          <article class="package"><h3>Windows installer</h3><p>Run Haxora-Setup.exe. When setup finishes, open Haxora from the Start menu.</p><a class="button primary" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">Haxora-Setup.exe ↓</a></article>
-          <article class="package"><h3>Portable package</h3><p>Extract Haxora.zip to a folder and open the Haxora.exe inside.</p><a class="button" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">Haxora.zip ↓</a></article>
+        <div class="split-grid">
+          <figure class="shot-frame" data-shot-title="Training — Keeper Bot">
+            <img src="../site/screens/training.png" width="1264" height="695" alt="Classic stadium in Haxora Training with Keeper bot active" />
+            <figcaption>
+              <span>Training · Keeper bot · <kbd>F</kbd> center ball · <kbd>R</kbd> reset</span>
+              <button type="button" class="zoom-hint">Enlarge ↗</button>
+            </figcaption>
+          </figure>
+
+          <div>
+            <div class="chip-row" aria-label="Training modes">
+              <span class="chip pitch">Free practice</span>
+              <span class="chip active">Keeper bot</span>
+              <span class="chip pitch">Press bot</span>
+              <span class="chip">Custom .hbs</span>
+            </div>
+
+            <dl class="feature-details">
+              <div>
+                <dt>Three practice modes, local physics</dt>
+                <dd>Work on wall passes in Free practice, take shots against the Keeper bot with a live goal/save counter, or hold the ball under pressure from the Press bot. Load your own <code>.hbs</code> stadium anytime.</dd>
+              </div>
+              <div>
+                <dt>Room browser and auto-join</dt>
+                <dd>Search room names, paste a room link, or return to favourite rooms and history. Enable <strong>auto-join</strong> on a full room so you connect the moment a slot opens.</dd>
+              </div>
+              <div>
+                <dt>Friends and non-intrusive DMs</dt>
+                <dd>See who is online, join a friend’s room, and send private messages mid-match. Notifications stay off the pitch with configurable position and visibility.</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </div>
     </section>
-    <section class="section" id="faq">
+
+    <section class="section alt">
       <div class="wrap">
-        <div class="section-head"><h2>Frequently asked questions</h2></div>
-        <div class="faq-list">
-          <details><summary>What is Haxora?</summary><p>A free, independent HaxBall client for Windows.</p></details>
-          <details id="language"><summary>How do I change the language?</summary><p>Use the TR / EN button in the main menu or go to Settings → General → Language.</p></details>
-          <details><summary>Where are new versions published?</summary><p>GitHub Releases has the current installer, ZIP package, and release notes.</p></details>
-          <details><summary>How do I watch a friend's clip?</summary><p>Paste the code they sent into the clip code field in Clips.</p></details>
+        <header class="section-head">
+          <h2>Everything the browser never gave you</h2>
+        </header>
+
+        <div class="matrix-grid">
+          <article class="matrix-cell">
+            <span class="matrix-tag">Performance</span>
+            <h3>Unlocked frame rate</h3>
+            <p>Configure frame rate options in <strong>Settings › Game › Performance</strong>. No browser tab overhead and no slowdown when unfocused.</p>
+          </article>
+          <article class="matrix-cell">
+            <span class="matrix-tag">Customization</span>
+            <h3>Themes &amp; shareable config codes</h3>
+            <p>Customize dark/light mode, accent color, ball skin, scoreboard, and minimap. Export your visual setup and key bindings as a code to share with friends.</p>
+          </article>
+          <article class="matrix-cell">
+            <span class="matrix-tag">Visuals</span>
+            <h3>Goal effects &amp; avatar reactions</h3>
+            <p>Pick separate pitch effects for scoring and conceding — or disable them completely. Bind emojis to keys for hold-to-show avatar reactions.</p>
+          </article>
+          <article class="matrix-cell">
+            <span class="matrix-tag">Chat</span>
+            <h3>Client-side muting</h3>
+            <p>Silence any player on your screen only without affecting anyone else. Works even in rooms that relay chat messages through a bot.</p>
+          </article>
+          <article class="matrix-cell">
+            <span class="matrix-tag">Integrations</span>
+            <h3>Spotify &amp; Discord Rich Presence</h3>
+            <p>Play, pause, or skip Spotify tracks without alt-tabbing mid-match. Show your Haxora status live on your Discord profile.</p>
+          </article>
+          <article class="matrix-cell">
+            <span class="matrix-tag">Interface</span>
+            <h3>Simple / Normal view &amp; EN / TR</h3>
+            <p>Keep the pitch distraction-free in Simple view or access full tools in Normal view. Switch between English and Turkish instantly from the top bar.</p>
+          </article>
         </div>
       </div>
     </section>
-    <section class="section paper" id="report"><div class="wrap"><header class="section-head"><h2>Report a problem</h2><a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Open a GitHub issue →</a></header><p>Include your Haxora version and the steps that reproduce the problem.</p></div></section>
+
+    <section class="section" id="install">
+      <div class="wrap">
+        <header class="section-lead">
+          <span class="section-kicker">Download &amp; Verify</span>
+          <h2>Download Haxora</h2>
+          <p id="safety">You can join rooms and play without signing in. An account is only used for friends, private messages, settings sync, and publishing clips.</p>
+        </header>
+
+        <div class="download-panel" id="release">
+          <div class="release-bar">
+            <div class="release-bar-left">
+              <span class="release-tag">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-release-version>Haxora 1.0.32</span>
+              </span>
+              <span class="release-req">Windows 10 / 11 · 64-bit · Official source: GitHub Releases</span>
+            </div>
+            <a data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Release notes &amp; SHA-256 ↗</a>
+          </div>
+
+          <div class="install-grid">
+            <article class="package">
+              <div class="package-head">
+                <h3>Windows installer</h3>
+                <span class="pkg-badge">Recommended</span>
+              </div>
+              <p>Run <code>Haxora-Setup.exe</code>. Once installed, launch Haxora straight from your Start menu.</p>
+              <div class="package-foot">
+                <a class="button primary" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+                  Haxora-Setup.exe
+                </a>
+                <span class="pkg-size" data-asset-size="Haxora-Setup.exe">~99 MB</span>
+              </div>
+            </article>
+
+            <article class="package">
+              <div class="package-head">
+                <h3>Portable package</h3>
+                <span class="pkg-badge neutral">No setup</span>
+              </div>
+              <p>Extract <code>Haxora.zip</code> into any folder and run the <code>Haxora.exe</code> inside directly.</p>
+              <div class="package-foot">
+                <a class="button" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+                  Haxora.zip
+                </a>
+                <span class="pkg-size" data-asset-size="Haxora.zip">~150 MB</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="verify-bar">
+            <div class="verify-block">
+              <strong>Verify with SHA-256</strong>
+              <p>Check the file hash in PowerShell and compare it against the SHA-256 listed on the GitHub release:</p>
+              <div class="cmd-box">
+                <code>Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256</code>
+                <button type="button" class="copy-btn" data-copy="Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256">Copy</button>
+              </div>
+            </div>
+            <div class="verify-block">
+              <strong>Windows SmartScreen note</strong>
+              <p>If Windows says it <em>“protected your PC”</em>, click <strong>More info → Run anyway</strong>. Because Haxora is a free, independent project without a paid code-signing certificate, Windows shows this standard warning on unsigned builds.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq">
+      <div class="wrap">
+        <header class="section-head" id="report">
+          <h2>Frequently asked questions</h2>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Report a problem ↗</a>
+        </header>
+        <div class="faq-list">
+          <details>
+            <summary>What is Haxora?</summary>
+            <p>A free, ad-free, independent HaxBall desktop client for Windows 10 and 11 (64-bit), built on <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a>. It has no official affiliation with HaxBall.</p>
+          </details>
+          <details id="language">
+            <summary>How do I change the language?</summary>
+            <p>Use the <strong>TR / EN</strong> pill in the top bar or go to <strong>Settings › General › Language</strong>. The switch applies immediately with no restart required.</p>
+          </details>
+          <details>
+            <summary>Does muting affect other players?</summary>
+            <p>No. Muting is strictly client-side — it hides messages on your screen only, including in rooms that relay chat through a bot.</p>
+          </details>
+          <details>
+            <summary>How do I watch a friend’s clip?</summary>
+            <p>Open the <strong>Clips</strong> tab from the main menu and paste their code into the <strong>Clip code</strong> field at the top right.</p>
+          </details>
+          <details>
+            <summary>How does Spotify integration handle my account?</summary>
+            <p>Sign-in happens through Spotify’s own authorization screen. Haxora never sees your password and only controls playback (play, pause, skip).</p>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-row">
-        <strong>Haxora · <a href="https://github.com/nycr0x">nycr0x</a></strong>
-        <div class="footer-links"><a href="https://github.com/nycr0x/Haxora-haxball-client">GitHub</a><a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Releases</a><a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Report a problem</a><a href="../" hreflang="tr">Türkçe</a></div>
+        <div class="footer-brand">
+          <img src="../site/Haxora_Icon.png" width="24" height="24" alt="" />
+          <span>HAXORA · <a href="https://github.com/nycr0x">nycr0x</a></span>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#install">Install</a>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client">GitHub</a>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Releases</a>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Report a problem</a>
+          <a href="../" lang="tr" hreflang="tr">Türkçe</a>
+        </div>
       </div>
-      <p>Haxora is an independent project for the HaxBall community.</p>
+      <p class="footer-note">Haxora is an independent project for the HaxBall community and is not affiliated with HaxBall. Built on <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a>.</p>
     </div>
   </footer>
-  <script src="../site/home.js?v=33" defer></script>
+
+  <script src="../site/home.js?v=34" defer></script>
 </body>
 </html>
